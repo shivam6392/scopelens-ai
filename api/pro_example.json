@@ -1,0 +1,308 @@
+{
+  "requirements": [
+    {
+      "id": "R01",
+      "statement": "Our goal is to reduce support workload.",
+      "type": "Context",
+      "suggested_type": "Context",
+      "score": 0.941
+    },
+    {
+      "id": "R02",
+      "statement": "Customers can ask the chatbot about orders.",
+      "type": "Feature",
+      "suggested_type": "Feature",
+      "score": 0.905
+    },
+    {
+      "id": "R03",
+      "statement": "Agents can escalate conversations to staff.",
+      "type": "Feature",
+      "suggested_type": "Feature",
+      "score": 0.886
+    },
+    {
+      "id": "R04",
+      "statement": "The assistant should provide accurate answers.",
+      "type": "Quality",
+      "suggested_type": "Quality",
+      "score": 0.88
+    },
+    {
+      "id": "R05",
+      "statement": "The system must be secure.",
+      "type": "Quality",
+      "suggested_type": "Quality",
+      "score": 0.866
+    },
+    {
+      "id": "R06",
+      "statement": "The project must use an open source model.",
+      "type": "Constraint",
+      "suggested_type": "Constraint",
+      "score": 0.919
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "R04",
+      "term": "accurate",
+      "suggestion": "Define accuracy metric, target and test set."
+    },
+    {
+      "id": "R05",
+      "term": "secure",
+      "suggestion": "Specify access controls, encryption and threat assumptions."
+    }
+  ],
+  "coverage": [
+    {
+      "topic": "Business objective",
+      "status": "Mentioned",
+      "evidence": [
+        "R01"
+      ],
+      "question": "What business outcome should improve, and how will it be measured?"
+    },
+    {
+      "topic": "Users and roles",
+      "status": "Mentioned",
+      "evidence": [
+        "R02",
+        "R03"
+      ],
+      "question": "Who will use the solution and what permissions should each role have?"
+    },
+    {
+      "topic": "Budget",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What is the approved implementation and operating budget?"
+    },
+    {
+      "topic": "Delivery timeline",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What is the target launch date and milestone schedule?"
+    },
+    {
+      "topic": "Integrations",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "Which existing systems, APIs and authentication methods must be integrated?"
+    },
+    {
+      "topic": "Data and privacy",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What data is processed, who may access it, and what retention and consent rules apply?"
+    },
+    {
+      "topic": "Measurable quality",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What measurable latency, availability, accessibility or model quality thresholds apply?"
+    },
+    {
+      "topic": "Acceptance and ownership",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "Who approves delivery and what acceptance tests must pass?"
+    },
+    {
+      "topic": "AI grounding and fallback",
+      "status": "Mentioned",
+      "evidence": [
+        "R03"
+      ],
+      "question": "What approved knowledge sources and human fallback should the AI use?"
+    },
+    {
+      "topic": "AI evaluation",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "Which evaluation dataset and quality thresholds define a successful AI system?"
+    }
+  ],
+  "coverage_percent": 30,
+  "conflicts": [],
+  "disclaimer": "Draft only. Keyword mentions do not establish completeness; scores are uncalibrated. Human approval required.",
+  "risk_queue": [
+    {
+      "priority": "P1",
+      "kind": "Discovery gap",
+      "title": "Data and privacy",
+      "evidence": [],
+      "action": "What data is processed, who may access it, and what retention and consent rules apply?",
+      "guidance": [
+        {
+          "id": "PB-06",
+          "title": "Data handling",
+          "guidance": "Agree on data inventory, access permissions, retention, deletion, encryption and permitted processors.",
+          "similarity": 0.58
+        }
+      ]
+    },
+    {
+      "priority": "P1",
+      "kind": "Discovery gap",
+      "title": "Acceptance and ownership",
+      "evidence": [],
+      "action": "Who approves delivery and what acceptance tests must pass?",
+      "guidance": [
+        {
+          "id": "PB-08",
+          "title": "Acceptance gates",
+          "guidance": "Name the approver and agree on acceptance tests, sign-off process and change-control rules.",
+          "similarity": 0.596
+        }
+      ]
+    },
+    {
+      "priority": "P1",
+      "kind": "Discovery gap",
+      "title": "AI evaluation",
+      "evidence": [],
+      "action": "Which evaluation dataset and quality thresholds define a successful AI system?",
+      "guidance": [
+        {
+          "id": "PB-10",
+          "title": "Model evaluation",
+          "guidance": "Agree on held-out evaluation data, precision/recall or task success metrics, and failure review.",
+          "similarity": 0.466
+        }
+      ]
+    },
+    {
+      "priority": "P1",
+      "kind": "Ambiguity",
+      "title": "accurate",
+      "evidence": [
+        "R04"
+      ],
+      "action": "Define accuracy metric, target and test set.",
+      "guidance": [
+        {
+          "id": "PB-01",
+          "title": "Outcome and baseline",
+          "guidance": "Define a measurable success metric, its current baseline, and a person responsible for measurement.",
+          "similarity": 0.176
+        }
+      ]
+    },
+    {
+      "priority": "P1",
+      "kind": "Ambiguity",
+      "title": "secure",
+      "evidence": [
+        "R05"
+      ],
+      "action": "Specify access controls, encryption and threat assumptions.",
+      "guidance": [
+        {
+          "id": "PB-06",
+          "title": "Data handling",
+          "guidance": "Agree on data inventory, access permissions, retention, deletion, encryption and permitted processors.",
+          "similarity": 0.223
+        }
+      ]
+    },
+    {
+      "priority": "P2",
+      "kind": "Discovery gap",
+      "title": "Budget",
+      "evidence": [],
+      "action": "What is the approved implementation and operating budget?",
+      "guidance": [
+        {
+          "id": "PB-03",
+          "title": "Commercial constraints",
+          "guidance": "Confirm approved implementation and recurring cost ceilings; do not infer a quotation.",
+          "similarity": 0.405
+        }
+      ]
+    },
+    {
+      "priority": "P2",
+      "kind": "Discovery gap",
+      "title": "Delivery timeline",
+      "evidence": [],
+      "action": "What is the target launch date and milestone schedule?",
+      "guidance": [
+        {
+          "id": "PB-04",
+          "title": "Delivery gates",
+          "guidance": "Confirm milestone dates, dependencies, review windows and what is excluded from the first release.",
+          "similarity": 0.456
+        }
+      ]
+    },
+    {
+      "priority": "P2",
+      "kind": "Discovery gap",
+      "title": "Integrations",
+      "evidence": [],
+      "action": "Which existing systems, APIs and authentication methods must be integrated?",
+      "guidance": [
+        {
+          "id": "PB-05",
+          "title": "Integration contract",
+          "guidance": "Confirm API ownership, sandbox credentials, payload format, rate limits, failure handling and integration tests.",
+          "similarity": 0.179
+        }
+      ]
+    },
+    {
+      "priority": "P2",
+      "kind": "Discovery gap",
+      "title": "Measurable quality",
+      "evidence": [],
+      "action": "What measurable latency, availability, accessibility or model quality thresholds apply?",
+      "guidance": [
+        {
+          "id": "PB-07",
+          "title": "Performance and quality",
+          "guidance": "Specify target metric, numerical threshold, workload, environment and measurement procedure.",
+          "similarity": 0.425
+        }
+      ]
+    }
+  ],
+  "review_status": "Clarification required",
+  "playbook_matches": [
+    {
+      "id": "PB-07",
+      "title": "Performance and quality",
+      "guidance": "Specify target metric, numerical threshold, workload, environment and measurement procedure.",
+      "similarity": 0.139
+    },
+    {
+      "id": "PB-10",
+      "title": "Model evaluation",
+      "guidance": "Agree on held-out evaluation data, precision/recall or task success metrics, and failure review.",
+      "similarity": 0.123
+    }
+  ],
+  "draft_acceptance": [
+    {
+      "source_id": "R02",
+      "source": "Customers can ask the chatbot about orders.",
+      "draft": "Demonstrate the stated behavior or measure the stated target in an agreed test environment. Confirm preconditions, expected result and approver with the client."
+    },
+    {
+      "source_id": "R03",
+      "source": "Agents can escalate conversations to staff.",
+      "draft": "Demonstrate the stated behavior or measure the stated target in an agreed test environment. Confirm preconditions, expected result and approver with the client."
+    },
+    {
+      "source_id": "R04",
+      "source": "The assistant should provide accurate answers.",
+      "draft": "Demonstrate the stated behavior or measure the stated target in an agreed test environment. Confirm preconditions, expected result and approver with the client."
+    },
+    {
+      "source_id": "R05",
+      "source": "The system must be secure.",
+      "draft": "Demonstrate the stated behavior or measure the stated target in an agreed test environment. Confirm preconditions, expected result and approver with the client."
+    }
+  ]
+}

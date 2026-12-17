@@ -1,0 +1,53 @@
+{
+  "unchanged": [
+    {
+      "before": {
+        "id": "R01",
+        "statement": "Users can upload PDFs.",
+        "type": "Feature",
+        "suggested_type": "Feature",
+        "score": 0.818
+      },
+      "after": {
+        "id": "R01",
+        "statement": "Users can upload PDFs.",
+        "type": "Feature",
+        "suggested_type": "Feature",
+        "score": 0.818
+      }
+    }
+  ],
+  "possible_revisions": [
+    {
+      "before": {
+        "id": "R02",
+        "statement": "The budget is 50000 rupees.",
+        "type": "Constraint",
+        "suggested_type": "Constraint",
+        "score": 0.841
+      },
+      "after": {
+        "id": "R02",
+        "statement": "The budget is 80000 rupees.",
+        "type": "Constraint",
+        "suggested_type": "Constraint",
+        "score": 0.84
+      },
+      "similarity": 0.865,
+      "review": "Possible revision; confirm semantic impact."
+    }
+  ],
+  "added": [
+    {
+      "id": "R03",
+      "statement": "The system must be secure.",
+      "type": "Quality",
+      "suggested_type": "Quality",
+      "score": 0.866
+    }
+  ],
+  "removed": [],
+  "previous_risks": 6,
+  "current_risks": 7,
+  "note": "Lexical candidates only. No automatic acceptance, effort estimate, or change approval."
+}

@@ -1,0 +1,226 @@
+{
+  "training_examples": 64,
+  "test_examples": 24,
+  "accuracy": 0.9583333333333334,
+  "macro_f1": 0.9580419580419581,
+  "accepted": 23,
+  "accepted_accuracy": 1.0,
+  "labels": [
+    "Feature",
+    "Quality",
+    "Constraint",
+    "Context"
+  ],
+  "confusion_matrix": [
+    [
+      5,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      6
+    ]
+  ],
+  "classification_report": {
+    "Constraint": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "Context": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "Feature": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.9090909090909091,
+      "support": 6.0
+    },
+    "Quality": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "accuracy": 0.9583333333333334,
+    "macro avg": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9580419580419581,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.958041958041958,
+      "support": 24.0
+    }
+  },
+  "test_predictions": [
+    {
+      "text": "Members can download their payment history",
+      "expected": "Feature",
+      "predicted": "Feature",
+      "score": 0.844
+    },
+    {
+      "text": "Staff can assign tickets to another agent",
+      "expected": "Feature",
+      "predicted": "Feature",
+      "score": 0.675
+    },
+    {
+      "text": "The bot should send a notification when a ticket is opened",
+      "expected": "Feature",
+      "predicted": "Quality",
+      "score": 0.44
+    },
+    {
+      "text": "Customers can cancel a booking",
+      "expected": "Feature",
+      "predicted": "Feature",
+      "score": 0.889
+    },
+    {
+      "text": "The portal displays account balances",
+      "expected": "Feature",
+      "predicted": "Feature",
+      "score": 0.661
+    },
+    {
+      "text": "The app allows users to edit their profile",
+      "expected": "Feature",
+      "predicted": "Feature",
+      "score": 0.491
+    },
+    {
+      "text": "The API should respond in under 300 milliseconds",
+      "expected": "Quality",
+      "predicted": "Quality",
+      "score": 0.847
+    },
+    {
+      "text": "The dashboard must be user friendly",
+      "expected": "Quality",
+      "predicted": "Quality",
+      "score": 0.6
+    },
+    {
+      "text": "The website should load in three seconds",
+      "expected": "Quality",
+      "predicted": "Quality",
+      "score": 0.77
+    },
+    {
+      "text": "Service availability should reach 99.95 percent",
+      "expected": "Quality",
+      "predicted": "Quality",
+      "score": 0.876
+    },
+    {
+      "text": "The system should encrypt personal data",
+      "expected": "Quality",
+      "predicted": "Quality",
+      "score": 0.833
+    },
+    {
+      "text": "The model must attain 85 percent precision",
+      "expected": "Quality",
+      "predicted": "Quality",
+      "score": 0.674
+    },
+    {
+      "text": "The budget is capped at 75000 rupees",
+      "expected": "Constraint",
+      "predicted": "Constraint",
+      "score": 0.789
+    },
+    {
+      "text": "We must use an existing Azure subscription",
+      "expected": "Constraint",
+      "predicted": "Constraint",
+      "score": 0.863
+    },
+    {
+      "text": "The delivery deadline is 1 September",
+      "expected": "Constraint",
+      "predicted": "Constraint",
+      "score": 0.74
+    },
+    {
+      "text": "The solution must be completed within four weeks",
+      "expected": "Constraint",
+      "predicted": "Constraint",
+      "score": 0.517
+    },
+    {
+      "text": "No external paid APIs may be used",
+      "expected": "Constraint",
+      "predicted": "Constraint",
+      "score": 0.523
+    },
+    {
+      "text": "Hosting must be in India",
+      "expected": "Constraint",
+      "predicted": "Constraint",
+      "score": 0.533
+    },
+    {
+      "text": "Our company currently uses spreadsheets for attendance",
+      "expected": "Context",
+      "predicted": "Context",
+      "score": 0.88
+    },
+    {
+      "text": "Our customers are independent clinics",
+      "expected": "Context",
+      "predicted": "Context",
+      "score": 0.831
+    },
+    {
+      "text": "The goal is to cut manual administration",
+      "expected": "Context",
+      "predicted": "Context",
+      "score": 0.757
+    },
+    {
+      "text": "We operate several retail outlets",
+      "expected": "Context",
+      "predicted": "Context",
+      "score": 0.756
+    },
+    {
+      "text": "Our staff handles a large volume of support calls",
+      "expected": "Context",
+      "predicted": "Context",
+      "score": 0.82
+    },
+    {
+      "text": "Our clients are local schools",
+      "expected": "Context",
+      "predicted": "Context",
+      "score": 0.881
+    }
+  ],
+  "functional_checks_passed": 7
+}
