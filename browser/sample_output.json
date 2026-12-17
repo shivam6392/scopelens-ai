@@ -1,0 +1,130 @@
+{
+  "requirements": [
+    {
+      "id": "R01",
+      "statement": "Our goal is to reduce support workload.",
+      "type": "Context",
+      "suggested_type": "Context",
+      "score": 0.941
+    },
+    {
+      "id": "R02",
+      "statement": "Customers can ask the chatbot about orders.",
+      "type": "Feature",
+      "suggested_type": "Feature",
+      "score": 0.905
+    },
+    {
+      "id": "R03",
+      "statement": "Agents can escalate conversations to staff.",
+      "type": "Feature",
+      "suggested_type": "Feature",
+      "score": 0.886
+    },
+    {
+      "id": "R04",
+      "statement": "The assistant should provide accurate answers.",
+      "type": "Quality",
+      "suggested_type": "Quality",
+      "score": 0.88
+    },
+    {
+      "id": "R05",
+      "statement": "The system must be secure.",
+      "type": "Quality",
+      "suggested_type": "Quality",
+      "score": 0.866
+    },
+    {
+      "id": "R06",
+      "statement": "The project must use an open source model.",
+      "type": "Constraint",
+      "suggested_type": "Constraint",
+      "score": 0.919
+    }
+  ],
+  "ambiguities": [
+    {
+      "id": "R04",
+      "term": "accurate",
+      "suggestion": "Define accuracy metric, target and test set."
+    },
+    {
+      "id": "R05",
+      "term": "secure",
+      "suggestion": "Specify access controls, encryption and threat assumptions."
+    }
+  ],
+  "coverage": [
+    {
+      "topic": "Business objective",
+      "status": "Mentioned",
+      "evidence": [
+        "R01"
+      ],
+      "question": "What business outcome should improve, and how will it be measured?"
+    },
+    {
+      "topic": "Users and roles",
+      "status": "Mentioned",
+      "evidence": [
+        "R02",
+        "R03"
+      ],
+      "question": "Who will use the solution and what permissions should each role have?"
+    },
+    {
+      "topic": "Budget",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What is the approved implementation and operating budget?"
+    },
+    {
+      "topic": "Delivery timeline",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What is the target launch date and milestone schedule?"
+    },
+    {
+      "topic": "Integrations",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "Which existing systems, APIs and authentication methods must be integrated?"
+    },
+    {
+      "topic": "Data and privacy",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What data is processed, who may access it, and what retention and consent rules apply?"
+    },
+    {
+      "topic": "Measurable quality",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "What measurable latency, availability, accessibility or model quality thresholds apply?"
+    },
+    {
+      "topic": "Acceptance and ownership",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "Who approves delivery and what acceptance tests must pass?"
+    },
+    {
+      "topic": "AI grounding and fallback",
+      "status": "Mentioned",
+      "evidence": [
+        "R03"
+      ],
+      "question": "What approved knowledge sources and human fallback should the AI use?"
+    },
+    {
+      "topic": "AI evaluation",
+      "status": "Not detected",
+      "evidence": [],
+      "question": "Which evaluation dataset and quality thresholds define a successful AI system?"
+    }
+  ],
+  "coverage_percent": 30,
+  "conflicts": [],
+  "disclaimer": "Draft only. Keyword mentions do not establish completeness; scores are uncalibrated. Human approval required."
+}
